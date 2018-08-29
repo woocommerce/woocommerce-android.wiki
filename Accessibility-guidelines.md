@@ -4,7 +4,7 @@ When an Activity comes to the foreground, TalkBack announces it’s title. When 
 ### Images
 Illustrative images and images with labels should have `importantForAccessibility` set to “no” -> `android:importantForAccessibility="no"`
 
-// TODO - screenshot example
+[[/images/Accessibility/ImportantForAccessibility.png|width=300]]
 
 ImageButtons with labels should have `contentDescription` set to null. _**Setting importanceForAccessibility to “no” makes them unfocusable in the accessibility mode.**_
 
