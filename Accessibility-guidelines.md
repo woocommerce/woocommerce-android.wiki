@@ -4,11 +4,12 @@ When an Activity comes to the foreground, TalkBack announces it’s title. When 
 ### Images
 Illustrative images and images with labels should have `importantForAccessibility` set to “no” -> `android:importantForAccessibility="no"`
 
-[[/images/Accessibility/ImportantForAccessibility.png|width=300px]]
-
 ImageButtons with labels should have `contentDescription` set to null. _**Setting importanceForAccessibility to “no” makes them unfocusable in the accessibility mode.**_
 
-// TODO - screenshot example
+_Example: The background image on the login prologue screen (below) does not require additional context because the text announces the intent of the view. The same is true of the JetPack login button._
+
+[[/images/Accessibility/ImportantForAccessibility.png|width=300px]]
+
 
 ### Labels
 When a UI element is just a label for another element, set the `labelFor` attribute.
