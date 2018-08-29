@@ -11,8 +11,10 @@ _Example: The background image on the login prologue screen (below) does not req
 [[/images/Accessibility/ImportantForAccessibility.png|width=300px]]
 
 
-### Labels
-When a UI element is just a label for another element, set the `labelFor` attribute.
+### Labels & Hints
+When a UI element is just a label for another element, set the `labelFor` attribute. 
+
+When labeling editable elements, such as `EditText` objects, use the `android:hint` XML attribute for static elements and `setHint()` for dynamic elements.
 
 // TODO audit and implement
 // TODO - screenshot example
