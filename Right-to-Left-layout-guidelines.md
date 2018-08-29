@@ -1,7 +1,9 @@
 Supporting Right-to-left written scripts is quite straightforward as most issues are handled automatically by the OS or are guarded by lint.
 
 ### Animations and Drawables
-TODO
+Whenever you add a new animation/drawable, consider whether it needs to be mirrored in RtL mode (Use ldrtl drawable selector - example drawable-ldrtl-v18).
+
+[TODO - add gifs once implemented](https://github.com/woocommerce/woocommerce-android/issues/330)
 
 ### Images/Icons
 Writing direction also affects time flow direction -> some asymmetric images/icons, such as `reply` or `back`, need to be mirrored.
