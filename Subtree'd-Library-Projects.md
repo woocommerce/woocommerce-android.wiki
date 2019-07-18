@@ -31,7 +31,7 @@ Use the following command to pull in any updates from the `develop` branch of th
 
 ### After the Login Library PR is approved and merged
 1. Open the [WordPress-Android][wp-android] repo and switch to the branch created in step 5 of [the last section](#after-main-pr-containing-changes-is-approved-and-merged).
-2. Use the following command to pull in changes to the `develop` branch in the [WordPress-Login-Flow-Android] repo into the current branch:
+2. Use the following command to pull in changes to the `develop` branch in the [WordPress-Login-Flow-Android][wp-login] repo into the current branch:
 
     `$ git subtree pull --prefix=libs/login git@github.com:wordpress-mobile/WordPress-Login-Flow-Android.git develop --squash`
 3. Update the PR with any additional notes and mark it as ready for review by taking it out of draft.
