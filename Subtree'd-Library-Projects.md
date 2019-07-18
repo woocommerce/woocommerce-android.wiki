@@ -1,9 +1,13 @@
 The login library (aka [WordPress-Login-Flow-Android][wp-login]) is managed as separate open source project and is git-subtree'd into the WooCommerce Android app source tree. 
 
-## Warning
-Only use **`git version 2.19`** or less! If `2.20.x` is used it will corrupt the source tree!
+**Important**: Only use **`git version 2.19`** or less for all of these subtree commands! If `2.20.x` is used it will corrupt the source tree!
 
-## Working with the Login Library submodule
+## Contents
+
+* [Working with the Login Library Submodule](#working-with-the-login-library-submodule)
+* [Subtree Cheatsheet](#subtree-cheatsheet)
+
+## Working with the Login Library Submodule
 
 ### Before making changes to files in /libs/login
 
