@@ -9,8 +9,8 @@ On top of the Android linter rules (run for this project using `./gradlew lintVa
 
 You can run checkstyle via a gradle command:
 
-```
-$ ./gradlew checkstyle
+```bash
+./gradlew checkstyle
 ```
 
 It generates an HTML report in `WooCommerce/build/reports/checkstyle/checkstyle.html`.
