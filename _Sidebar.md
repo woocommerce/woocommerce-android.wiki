@@ -8,7 +8,7 @@
 * [WordPress.com](https://wordpress.com/)
 * [Jetpack Plugin](https://jetpack.com/)
 
-## Processs
+## Process
 
 * [[Accessibility guidelines]]
 * [[Coding Style]]
