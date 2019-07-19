@@ -2,7 +2,19 @@
 
 # WooDroid Wiki
 
-[[Home]] of the Wiki
+* [[Home]] of the Wiki
+* [WooCommerce.com](https://woocommerce.com/)
+* [WordPress.org](https://wordpress.org/)
+* [WordPress.com](https://wordpress.com/)
+* [Jetpack Plugin](https://jetpack.com/)
+
+## Processs
+
+* [[Accessibility guidelines]]
+* [[Coding Style]]
+* [[Pull Request Guidelines]]
+* [[Right to Left layout guidelines]]
+* [[Subtree'd Library Projects]]
 
 ## Dev Resources
 
@@ -16,3 +28,15 @@
 * [WCAndroid User Documentation](https://docs.woocommerce.com/document/android/)
 * [Become a beta tester](https://woocommercehalo.wordpress.com/faq/)
 * [Request a feature](http://ideas.woocommerce.com/forums/133476-woocommerce?category_id=84283)
+
+## Other Mobile Apps
+
+* [WooCommerce iOS](https://github.com/woocommerce/woocommerce-ios)
+* [WordPress Android](https://github.com/wordpress-mobile/WordPress-Android)
+* [WordPress iOS](https://github.com/wordpress-mobile/WordPress-iOS)
+* [SimpleNote Android](https://github.com/Automattic/simplenote-android)
+* [SimpleNote iOS](https://github.com/Automattic/simplenote-ios)
+
+---
+
+Brought to you by [Automattic](https://automattic.com/)
