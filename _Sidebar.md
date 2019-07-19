@@ -2,7 +2,7 @@
 
 [[Home]] of the Wiki
 
-## Development Resources
+## Dev Resources
 
 * [Woo Style Guide](https://woocommerce.com/style-guide/)
 * [Woo REST API](https://woocommerce.github.io/woocommerce-rest-api-docs/#introduction)
