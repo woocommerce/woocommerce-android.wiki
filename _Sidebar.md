@@ -9,7 +9,7 @@
 * [Login Library (Authentication)](https://github.com/wordpress-mobile/WordPress-Login-Flow-Android)
 * [FluxC Library (Network & Storage)](https://github.com/wordpress-mobile/WordPress-FluxC-Android)
 
-## Application Resources
+## App Resources
 
 * [WCAndroid User Documentation](https://docs.woocommerce.com/document/android/)
 * [Become a beta tester](https://woocommercehalo.wordpress.com/faq/)
