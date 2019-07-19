@@ -1,4 +1,4 @@
-[[/images/woo.png|width=100px]]
+[[/images/woo.png]]
 
 # WooDroid Wiki
 
