@@ -1,4 +1,6 @@
-Welcome to the WooCommerce for Android (WCAndroid for short) wiki! This wiki is primarily aimed at engineers building or making contributions to the WooCommerce for Android mobile app.
+[[/images/woo.png]]
+
+Welcome to the **WooCommerce for Android** (a.k.a WCAndroid) wiki! This wiki is primarily aimed at engineers building or making contributions to the WooCommerce for Android mobile app.
 
 The **WooCommerce for Android** mobile app was officially released early in 2019 with the MVLP (minimum viable loveable product) version. The core development team is small, but we love this project and work hard to push new updates and features every two weeks. Our goal is to create the perfect mobile companion app for WooCommerce by keeping the interface clean and easy to navigate, selecting features that make the most sense on mobile, and harnessing the power of mobile to deliver timely store notifications. This app is a work in progress and many core features are still actively being developed. If you have an idea for a feature, or just want to upvote an existing feature request, please visit our [ideas board](http://ideas.woocommerce.com/forums/133476-woocommerce?category_id=84283).
 

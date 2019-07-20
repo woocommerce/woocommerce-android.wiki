@@ -1,5 +1,3 @@
-[[/images/woo.png]]
-
 # WooDroid Wiki
 
 * [[Home]] of the Wiki
