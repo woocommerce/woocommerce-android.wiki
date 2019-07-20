@@ -1,0 +1,1 @@
+Made with ❤️ by [Automattic](https://automattic.com/). Love to code? [We're hiring!](https://automattic.com/work-with-us/)
