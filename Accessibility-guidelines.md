@@ -27,7 +27,7 @@ When an Activity comes to the foreground, TalkBack announces it’s title. When 
 
 > _Example: The **email note to customer** component was specifically built to better communicate the purpose of this settings by using a focusable container_
 
-[[/images/Accessibility/grouping_content.png]]
+[[/images/Accessibility/grouping_content.png|width=300px]]
 
 ## Custom Views
 
