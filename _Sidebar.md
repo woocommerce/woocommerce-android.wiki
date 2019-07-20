@@ -20,6 +20,7 @@
 
 * [Woo Style Guide](https://woocommerce.com/style-guide/)
 * [Woo REST API](https://woocommerce.github.io/woocommerce-rest-api-docs/#introduction)
+* [Network & Storage Architecture](https://github.com/wordpress-mobile/WordPress-FluxC-Android/wiki/Architecture)
 * [Login Library (Authentication)](https://github.com/wordpress-mobile/WordPress-Login-Flow-Android)
 * [FluxC Library (Network & Storage)](https://github.com/wordpress-mobile/WordPress-FluxC-Android)
 
@@ -36,7 +37,3 @@
 * [WordPress iOS](https://github.com/wordpress-mobile/WordPress-iOS)
 * [SimpleNote Android](https://github.com/Automattic/simplenote-android)
 * [SimpleNote iOS](https://github.com/Automattic/simplenote-ios)
-
----
-
-Brought to you by [Automattic](https://automattic.com/)
