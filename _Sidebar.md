@@ -1,6 +1,6 @@
 # WooDroid Wiki
 
-* [[Home]] of the Wiki
+* Wiki [[Home]]
 * [WooCommerce.com](https://woocommerce.com/)
 * [WordPress.org](https://wordpress.org/)
 * [WordPress.com](https://wordpress.com/)
