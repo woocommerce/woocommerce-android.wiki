@@ -24,7 +24,14 @@ Below are the theme subsystems for android:  ::link to woo designs::
 * **Color** - Color definitions used throughout the app
 * **Shape** - Edge and corner treatments for the three main shapes used in an Android app
 
-[[images/shape-overview.png]]
+  Small | Medium | Large
+  -- | -- | --
+  Button | Card | BottomSheet
+  Chip | dialog | NavigationDrawer
+  FAB | Menu | 
+  Extended FAB | |
+  Snackbar | |
+  Text field | |
 ￼
 
 # WCAndroid Implementation <a name="implementation">
