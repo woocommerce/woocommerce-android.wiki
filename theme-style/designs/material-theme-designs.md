@@ -14,7 +14,7 @@ This page contains the material theme designs that govern theming inside the Woo
 
 | Light | Dark  |
 | -- | -- |
-| [[images/colors-light.png]] | [[images/colors-dark.png]]
+| <img src="images/colors-light.png"/> | [[images/colors-dark.png]]
 
 <a name="typography">
 
