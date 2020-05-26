@@ -13,6 +13,7 @@
 * [[Pull Request Guidelines]]
 * [[Right to Left layout guidelines]]
 * [[Subtree'd Library Projects]]
+* [[Theme & Styling the App]]
 
 ## Dev Resources
 
