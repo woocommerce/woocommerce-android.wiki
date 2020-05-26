@@ -3,10 +3,10 @@
 Wiki [[Home]] » **[Themes & Styles](Theme-&-Styling-the-App)**
 
 - **Material Theme Designs**
-  - [Color palette](#colors)
-  - [Typography](#typography)
-  - [Elevation](#elevation)
-  - [States](#states)
-  - [Components](#components)
+  - [Color palette](#design-colors)
+  - [Typography](#design-typography)
+  - [Elevation](#design-elevation)
+  - [States](#design-states)
+  - [Components](#design-components)
 - [[Implementation]]
 - [[Best Practices]]

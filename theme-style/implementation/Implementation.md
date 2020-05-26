@@ -65,7 +65,7 @@ Below are the theme subsystems for android:  ::link to woo designs::
 
 ### Colors
 
-> See [Color palette](#design-colors) for theme color designs
+> See [Color palette](material-theme-designs#design-colors) for theme color designs
 #### File: `wc_colors_base.xml`
 * Contains raw color values for the WooCommerce color palette. Color definitions added here should be named very specifically to identify the color (ex. *woo_purple_30*), and should only contain hexadecimal color values. 
 
@@ -89,7 +89,7 @@ Below are the theme subsystems for android:  ::link to woo designs::
 * Corner radius and edge definitions for the 3 shape styles. Changes made to these styles will be applied across the app.
 
 ### TextAppearance
-> See [Typography](#design-typography) for theme typography designs
+> See [Typography](material-theme-designs#design-typography) for theme typography designs
 #### File: `type.xml`
 * Text/font style definitions that override the material `TextAppearance` styles. These definitions are all used in the main `Theme.Woo.DayNight` theme.
 * It would be rare to use these directly in a view layout, but if you did, favor the theme attribute version (ex: Use `?attr/textAppearanceBody2` instead of `@style/TextAppearance.Woo.Body2`)
