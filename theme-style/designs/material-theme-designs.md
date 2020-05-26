@@ -2,13 +2,13 @@ This page contains the material theme designs that govern theming inside the Woo
 
 ## Contents
 
-- [Color palette](#colors)
-- [Typography](#typography)
-- [Elevation](#elevation)
-- [States](#states)
-- [Components](#components)
+- [Color palette](#design-colors)
+- [Typography](#design-typography)
+- [Elevation](#design-elevation)
+- [States](#design-states)
+- [Components](#design-components)
 
-<a name="colors">
+<a name="design-colors">
 
 ## Color Palette
 
@@ -16,7 +16,7 @@ This page contains the material theme designs that govern theming inside the Woo
 | -- | -- |
 | [[images/colors-light.png]] | [[images/colors-dark.png]] |
 
-<a name="typography">
+<a name="design-typography">
 
 ## Typography
 
@@ -24,7 +24,7 @@ This page contains the material theme designs that govern theming inside the Woo
 | -- | -- |
 | [[images/typo-light.png]] | [[images/typo-dark.png]] |
 
-<a name="elevation">
+<a name="design-elevation">
 
 ## Elevation
 
@@ -32,7 +32,7 @@ This page contains the material theme designs that govern theming inside the Woo
 | -- | -- |
 | [[images/elevation-light.png]] | [[images/elevation-dark.png]] |
 
-<a name="states">
+<a name="design-states">
 
 ## States
 
@@ -40,7 +40,7 @@ This page contains the material theme designs that govern theming inside the Woo
 | -- | -- |
 | [[images/states-light.png]] | [[images/states-dark.png]] |
 
-<a name="components">
+<a name="design-components">
 
 ## Components
 
