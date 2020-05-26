@@ -1,4 +1,4 @@
-# WooDroid Wiki
+# WCAndroid Wiki
 
 * Wiki [[Home]]
 * [WooCommerce.com](https://woocommerce.com/)
