@@ -32,7 +32,6 @@ Below are the theme subsystems for android:  ::link to woo designs::
   Extended FAB | |
   Snackbar | |
   Text field | |
-￼
 
 # WCAndroid Implementation <a name="implementation">
 
