@@ -2,4 +2,4 @@ This project supports light and dark themes for Android on all API versions this
 
 ## Contents
 
-- [Material Theme Designs](theme-style/material-theme-designs)
+- [Material Theme Designs](material-theme-designs)
