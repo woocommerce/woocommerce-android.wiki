@@ -14,7 +14,7 @@ This page contains the material theme designs that govern theming inside the Woo
 
 | Light | Dark  |
 | -- | -- |
-| <img src="images/colors-light.png"/> | [[images/colors-dark.png]]
+| [[images/colors-light.png]] | <img src="https://raw.githubusercontent.com/wiki/woocommerce/woocommerce-android/theme-style/designs/images/colors-dark.png"/> |
 
 <a name="typography">
 
