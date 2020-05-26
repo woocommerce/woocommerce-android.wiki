@@ -1,8 +1,8 @@
 # WooDroid Wiki
 
-* Wiki [[Home]] » **Themes & Styles**
+Wiki [[Home]] » **[Themes & Styles](Theme-&-Styling-the-App.md)**
 
-- Material Theme Designs
+- [[Material Theme Designs]]
   - Color palette
   - Typography
   - Elevation
