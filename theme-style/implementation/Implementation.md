@@ -5,17 +5,12 @@ The goal of this document is to give an overview of how the material dark/light 
 - [Styling in Android Basics](#basics)
 - [WCAndroid Implementation](#implementation)
 
-
-<a name="goals">
-
-# Implementation Goals
+# Implementation Goals <a name="goals">
 The goal is to maintain an easy to follow pattern for ensuring a consistent look and feel across the app by defining only base styles for use. All styles unless absolutely necessary should be generic enough that they can be applied anywhere in the app. There shouldn’t be a style for each area of the app (ex. Orders, Products). Each feature in the app should draw from the same pool of styles. To this end, avoid defining  properties that typically get changed frequently like `layout_margin`. 
 
 **Important:** *Before adding a new style ask yourself why one of the existing ones will not work and ask the designer if an existing style can be used instead.*
 
-<a name="basics">
-
-# Styling in Android Basics
+# Styling in Android Basics <a name="basics">
 ### Theming Categories
 Below are the basic theme-related categories for android:
 * **Theme** - Tied to active context. Typically applied at the Activity level but more recent versions of Android allow some widgets to also apply a theme. Applying a theme at a view level will override the active theme for the current context on that view.
@@ -30,10 +25,9 @@ Below are the theme subsystems for android:  ::link to woo designs::
 * **Shape** - Edge and corner treatments for the three main shapes used in an Android app
 
 [[images/shape-overview.png]]
-<a name="implementation">
 ￼
 
-# WCAndroid Implementation
+# WCAndroid Implementation <a name="implementation">
 
 ### Themes
 #### **File**: `themes.xml`
