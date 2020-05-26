@@ -1,4 +1,4 @@
-# WooDroid Wiki
+# WCAndroid Wiki
 
 Wiki [[Home]] » **[Themes & Styles](Theme-&-Styling-the-App)**
 
