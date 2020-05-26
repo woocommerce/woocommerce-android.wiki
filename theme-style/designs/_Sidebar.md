@@ -1,6 +1,6 @@
 # WooDroid Wiki
 
-Wiki [[Home]] » **[Themes & Styles](Theme-&-Styling-the-App.md)**
+Wiki [[Home]] » **[Themes & Styles](Theme-&-Styling-the-App)**
 
 - [[Material Theme Designs]]
   - [Color palette](#colors)
