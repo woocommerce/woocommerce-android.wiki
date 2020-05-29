@@ -1,4 +1,3 @@
-# Best Practices
 ### Use Material Components when Available
 * `MaterialTextView`
 * `MaterialCardView`
