@@ -24,6 +24,9 @@ Use the following command to pull in any updates from the `develop` branch of th
 
 2. Navigate to [WordPress-Login-Flow-Android][wp-login-branches] and locate the branch you just created
 3. Click the **New pull request** to open a new pull request and submit the login library changes for review. Be sure to reference the PR in `woocommerce-mobile` for additional information on the source of all the changes, as well as specific testing instructions.
+
+(**NOTE**: the remaining steps are optional. They are recommended if changes are really big and require a lot of work in WPAndroid)
+
 4. Switch to the [WordPress-Android][wp-android] repository and create a new branch off of `develop`
 5. Use the following command to pull in the remote login library branch (`[branch-name]`) created in step 1 into the current branch:
 
