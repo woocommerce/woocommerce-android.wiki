@@ -8,7 +8,7 @@
 
 ## Process
 
-* [[Accessibility guidelines]]
+* [Accessibility guidelines](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/accessibility-guidelines.md)
 * [Coding Style](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/coding-style.md)
 * [[Pull Request Guidelines]]
 * [[Right to Left layout guidelines]]
