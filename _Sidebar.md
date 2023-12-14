@@ -1,7 +1,7 @@
 # WCAndroid Wiki
 
 * Wiki [[Home]]
-* [WooCommerce.com](https://woocommerce.com/)
+* [Woo.com](https://woo.com/)
 * [WordPress.org](https://wordpress.org/)
 * [WordPress.com](https://wordpress.com/)
 * [Jetpack Plugin](https://jetpack.com/)
