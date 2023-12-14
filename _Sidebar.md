@@ -16,6 +16,8 @@
 * [Right to Left layout guidelines](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/right-to-left-layout-guidelines.md)
 * [Themes & Styling the App](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/theming-styling-best-practices.md)
 * [Using Compose](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/compose.md)
+* [Tracking Events](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/tracking-events.md)
+* [More](https://github.com/woocommerce/woocommerce-android/tree/trunk/docs)
 
 ## Dev Resources
 
