@@ -10,7 +10,7 @@
 
 * [Accessibility guidelines](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/accessibility-guidelines.md)
 * [Coding Style](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/coding-style.md)
-* [[Pull Request Guidelines]]
+* [Pull Request Guidelines](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/pull-request-guidelines.md)
 * [[Right to Left layout guidelines]]
 * [[Subtree'd Library Projects]]
 * [Themes & Styling the App](Themes-&-Styling-the-App)
