@@ -9,7 +9,7 @@
 ## Process
 
 * [[Accessibility guidelines]]
-* [Coding Style](https://raw.githubusercontent.com/woocommerce/woocommerce-android/trunk/docs/coding-style.md)
+* [Coding Style](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/coding-style.md)
 * [[Pull Request Guidelines]]
 * [[Right to Left layout guidelines]]
 * [[Subtree'd Library Projects]]
