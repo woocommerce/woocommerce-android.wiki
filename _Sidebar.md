@@ -1,7 +1,5 @@
 # WCAndroid Wiki
 
-[**Project Overview**](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/project-overview.md#project-overview)
-
 * Wiki [[Home]]
 * [Woo.com](https://woo.com/)
 * [WordPress.org](https://wordpress.org/)
