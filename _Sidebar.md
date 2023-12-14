@@ -12,8 +12,8 @@
 * [Coding Style](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/coding-style.md)
 * [Pull Request Guidelines](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/pull-request-guidelines.md)
 * [Right to Left layout guidelines](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/right-to-left-layout-guidelines.md)
-* [[Subtree'd Library Projects]]
-* [Themes & Styling the App](Themes-&-Styling-the-App)
+* [Themes & Styling the App](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/theming-styling-best-practices.md)
+* [Using Compose](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/compose.md)
 
 ## Dev Resources
 
