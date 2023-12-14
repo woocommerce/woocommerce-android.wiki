@@ -6,6 +6,9 @@
 * [WordPress.com](https://wordpress.com/)
 * [Jetpack Plugin](https://jetpack.com/)
 
+
+[Project Overview](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/compose.md)
+
 ## Process
 
 * [Accessibility guidelines](https://github.com/woocommerce/woocommerce-android/blob/trunk/docs/accessibility-guidelines.md)
