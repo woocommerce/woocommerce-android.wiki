@@ -9,7 +9,7 @@
 ## Process
 
 * [[Accessibility guidelines]]
-* [[Coding Style]]
+* [Coding Style](https://raw.githubusercontent.com/woocommerce/woocommerce-android/trunk/docs/coding-style.md)
 * [[Pull Request Guidelines]]
 * [[Right to Left layout guidelines]]
 * [[Subtree'd Library Projects]]
@@ -26,7 +26,7 @@
 ## App Resources
 
 * [WCAndroid User Documentation](https://docs.woocommerce.com/document/android/)
-* [Become a beta tester](https://woocommercehalo.wordpress.com/faq/)
+* https://woocommercehalo.wordpress.com/faq/
 * [Request a feature](http://ideas.woocommerce.com/forums/133476-woocommerce?category_id=84283)
 
 ## Other Mobile Apps
